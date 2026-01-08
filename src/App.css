@@ -1,0 +1,166 @@
+/* HERO IMAGE */
+* {
+  margin: 0;
+  padding: 0;
+}
+.hero {
+  width: 100%;
+  height: 100vh;
+  background-image: url("./assets/hero_img-sm.jpg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+/* OVERLAY NOIR SUR LA MOITIÉ HAUTE */
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 50%; /* 👈 moitié de l'image */
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 1;
+}
+
+/* CONTENU AU-DESSUS */
+.general {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* CONTENU AU-DESSUS */
+.general {
+  position: absolute;
+  top: 0;
+  left: 0;
+  gap: 10px;
+  width: 100%;
+  height: 100%;
+  margin-top: -55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  z-index: 2;
+}
+
+.card {
+  background: #121826cc;
+  height: 280px;
+  width: 480px;
+  border-radius: 10px;
+
+  border: 1px solid #6b7280; /* gris */
+}
+
+.cart {
+  background: #121826cc;
+  height: 280px;
+  width: 480px;
+  border-radius: 10px;
+
+  border: 1px solid #6b7280; /* gris */
+}
+.langue {
+  display: flex;
+  margin-left: 40px;
+  margin-top: 30px;
+  gap: 20px;
+
+  /* Ligne grise en dessous */
+  padding-bottom: 10px; /* espace entre contenu et ligne */
+  border-bottom: 0.5px solid #6b7280; /* ligne grise */
+}
+
+button {
+  padding: 5px;
+}
+p {
+  color: white;
+}
+
+button {
+  padding: 6px;
+  background-color: #121826; /* couleur de base */
+  color: white; /* texte blanc */
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s; /* animation douce */
+}
+
+/* Effet quand la souris passe dessus */
+button:hover {
+  background-color: #6b7280; /* gris au survol */
+}
+.img2 {
+  margin-left: 175px;
+
+  border: 2px solid #6b7280; /* gris */
+  display: flex;
+  justify-content: center;
+  width: 30px;
+  height: 25px;
+  border-radius: 10px;
+}
+.butom {
+  display: flex;
+  margin-top: 30px;
+  justify-content: center;
+  justify-content: space-between;
+}
+.left {
+  margin-left: 30px;
+  gap: 4px;
+  display: flex;
+}
+.img3 {
+  width: 30px;
+  height: 25px;
+  border-radius: 10px;
+
+  display: flex;
+  justify-content: center;
+  border: 2px solid #6b7280; /* gris */
+}
+.img4 {
+  width: 30px;
+  height: 25px;
+  border-radius: 10px;
+
+  display: flex;
+  justify-content: center;
+  border: 2px solid #6b7280; /* gris */
+}
+.blue {
+  margin-right: 30px;
+}
+.bluee {
+  background-color: #263fa9;
+  padding: 5px;
+  border: 1px solid #6b7280; /* gris */
+}
+.leftt {
+  display: flex;
+  margin-top: 30px;
+  margin-left: 30px;
+  gap: 5px;
+}
+.papa {
+  margin-left: 50px;
+  margin-top: 40px;
+}
+.papa {
+  height: 100px;
+  width: 200px;
+  background: #121826cc;
+  border: none;
+  color: white;
+}
